@@ -93,7 +93,7 @@ export default function Home() {
             <Typewriter
               options={{
                 strings: [
-                  '<span class="bg-gradient-to-r from-[#984300] to-[#FD6F00] bg-clip-text text-transparent">AI Automation Developer</span>',
+                  '<span class="bg-gradient-to-r from-[#984300] to-[#FD6F00] bg-clip-text text-transparent">AI Automation Engineer</span>',
                 ],
                 autoStart: true,
                 loop: true,
@@ -177,7 +177,7 @@ export default function Home() {
           <div className="absolute w-[80%] h-[85%] rounded-full bg-gray-800/60 blur-sm top-[20%] md:top-[10%] lg:top-[10%] xl:top-[10%] 2xl:top-[10%] lg:w-[85%] lg:h-[90%] xl:w-[85%] xl:h-[90%] 2xl:w-[85%] 2xl:h-[90%]"></div>
           <Image
             src="/images/shahzain-no-bg.png"
-            alt="Shahzain Ali — AI Automation Developer"
+            alt="Shahzain Ali — AI Automation Engineer"
             width={1300}
             height={1200}
             className="relative z-10 object-contain drop-shadow-2xl w-full h-auto min-w-[300px] md:w-[400px] md:min-w-0 lg:w-[500px] lg:min-w-0 xl:w-[500px] xl:min-w-0 2xl:w-[500px] 2xl:min-w-0 md:-translate-y-12 lg:-translate-y-12 xl:-translate-y-12 2xl:-translate-y-12  rounded-lg"
@@ -192,7 +192,7 @@ export default function Home() {
           <div className="absolute w-[85%] h-[90%] rounded-full bg-gray-800/60 blur-sm top-[5%] customsm:top-[18%] customsm:w-[90%] customsm:h-[90%] sm:top-[12%] smm:top-[8%] sm:w-[130%] sm:h-[120%] smm:w-[130%]  smm:h-[120%]"></div>
           <Image
             src="/images/shahzain-no-bg.png"
-            alt="Shahzain Ali — AI Automation Developer"
+            alt="Shahzain Ali — AI Automation Engineer"
             width={450}
             height={420}
             className="relative z-10 object-contain drop-shadow-2xl w-full h-full smm:!min-w-[380px] smm:!min-h-[340px] sm:!min-w-[460px] sm:!min-h-[420px] rounded-lg"

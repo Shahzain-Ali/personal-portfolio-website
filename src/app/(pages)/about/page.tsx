@@ -22,7 +22,7 @@ const About = () => {
 
           <div className="bg-gray-800 rounded-md p-4 shadow-custom h-auto relative ">
             <p className="text-gray-300 text-justify text-sm md:text-sm lg:text-base xl:text-base 2xl:text-base" >
-              I&apos;m Shahzain Ali, an AI Automation Developer from Pakistan. While
+              I&apos;m Shahzain Ali, an AI Automation Engineer from Pakistan. While
               most developers build apps, I build digital employees — autonomous
               AI agents that think, plan, and execute business tasks 24/7. I&apos;ve
               shipped an AI receptionist that books appointments end-to-end on

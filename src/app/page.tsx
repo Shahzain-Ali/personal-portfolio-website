@@ -7,6 +7,7 @@ import Teaching from "./(pages)/teaching/page";
 import TechStack from "./(pages)/tech-stack/page";
 import About from "./(pages)/about/page";
 import Education from "./(pages)/education/page";
+import Certifications from "./(pages)/certifications/page";
 import Contact from "./(pages)/contact/page";
 import Link from "next/link";
 import Image from "next/image";
@@ -105,9 +106,8 @@ export default function Home() {
         </div>
         
         <p className="text-gray-400 text-[0.95rem] sm:text-[1.1rem] md:text-[0.9rem] lg:text-[0.95rem] xl:text-[0.95rem] 2xl:text-[0.95rem] customsm:text-[0.8rem] mt-1 sm:mt-1 leading-relaxed max-w-[600px] sm:mx-auto">
-          I build digital employees &mdash; AI agents and automation systems that take repetitive work off people&apos;s
-          desks. They answer, decide and act on the systems a business already runs on, 24/7, within limits you set and
-          with a human in the loop where it matters.
+          I build AI agents that take repetitive work off people&apos;s desks. They work inside the tools a business
+          already uses, run 24/7 within limits you set, and wait for a person where it matters.
         </p>
 
         {/* #######################  Official websites links #################### */}
@@ -211,6 +211,7 @@ export default function Home() {
       <Teaching/>
       <TechStack/>
       <About/>
+      <Certifications/>
       <Education/>
       <Contact/>
     </div>

@@ -322,7 +322,7 @@ const CaseStudy = () => {
             <Body>
               A patient messages the clinic&apos;s number at any hour. The agent answers from the clinic profile,
               checks a real slot against the live sheet, offers the next open times if it&apos;s taken, and holds the
-              request until the owner approves it from their own phone. The confirmed appointment lands in a
+              request until the owner approves it from their own phone, or confirms it straight away if the clinic prefers. The confirmed appointment lands in a
               spreadsheet the booking team already has open. Every run emits traces and spans, so a booking that goes
               wrong can be opened and read step by step rather than guessed at.
             </Body>

@@ -29,12 +29,12 @@ const geistMono = localFont({
 
 const SITE_URL = "https://shahzainaliportfolio-website-vert.vercel.app";
 const DESCRIPTION =
-  "I build digital employees — AI agents and automation systems that take repetitive work off people's desks. Python, Google ADK, OpenAI Agents SDK, MCP servers, RAG with Qdrant, n8n, FastAPI and Docker.";
+  "I build AI agents that work inside the tools a business already uses, taking repetitive work off people's desks. Python, Google ADK, OpenAI Agents SDK, MCP servers, RAG with Qdrant, n8n, FastAPI and Docker.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Shahzain Ali — AI Automation Developer",
+    default: "Shahzain Ali — AI Automation Engineer",
     template: "%s — Shahzain Ali",
   },
   description: DESCRIPTION,
@@ -43,13 +43,13 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE_URL,
     siteName: "Shahzain Ali",
-    title: "Shahzain Ali — AI Automation Developer",
+    title: "Shahzain Ali — AI Automation Engineer",
     description: DESCRIPTION,
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Shahzain Ali — AI Automation Developer" }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Shahzain Ali — AI Automation Engineer" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shahzain Ali — AI Automation Developer",
+    title: "Shahzain Ali — AI Automation Engineer",
     description: DESCRIPTION,
     images: ["/og.png"],
   },

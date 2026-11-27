@@ -84,7 +84,7 @@ const projects: Project[] = [
     description:
       "Answers patient questions strictly from the clinic's knowledge base and books appointments end-to-end against real-time Google Sheets availability. Google ADK with tool calling, a guardrail that blocks repeat requests from the same number, and full trace and span observability.",
     decision:
-      "Owner approval runs on the owner's own phone, not a dashboard. Nobody had to learn a new tool for the agent to be trusted.",
+      "The clinic chooses: bookings confirm automatically, or wait for the owner to approve from their own phone. No dashboard, no new tool to learn.",
     tech: [
       "Google ADK",
       "GPT-4o-mini",
@@ -92,6 +92,7 @@ const projects: Project[] = [
       "FastAPI",
       "WhatsApp Cloud API",
       "Google Sheets",
+      "Langfuse",
       "Docker",
       "Render",
     ],
@@ -125,6 +126,7 @@ const projects: Project[] = [
       "Qdrant Cloud",
       "FastAPI",
       "Neon Postgres",
+      "RAGAS",
       "Docusaurus",
       "GitHub Actions",
     ],
@@ -214,7 +216,7 @@ const projects: Project[] = [
       "Email, social and accounting workflows behind one agent — architected with 7 MCP servers exposing 31 tools and 17 agent skills. Currently finishing the production phase and the operator dashboard.",
     decision:
       "Every sensitive action waits for a human. Autonomy stops where money and reputation start — that boundary is the product, not a limitation of it.",
-    tech: ["Python", "MCP Servers", "Streamlit", "Odoo 17", "PostgreSQL", "Playwright", "Docker"],
+    tech: ["Python", "MCP Servers", "OpenAI Evals", "Streamlit", "Odoo 17", "PostgreSQL", "Playwright", "Docker"],
     image: null,
     imageAlt: "The operator dashboard, in build",
     panelLabel: "Architecture — what exists today",

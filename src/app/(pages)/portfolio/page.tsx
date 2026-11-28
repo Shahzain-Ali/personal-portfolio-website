@@ -210,7 +210,7 @@ const projects: Project[] = [
     title: "FTE AI Employee",
     year: "2026",
     status: "repo",
-    statusLabel: "v1.0 released",
+    statusLabel: "v1.0 · local demo",
     outcome: "An invoice request email becomes a sent invoice and a WhatsApp alert, with no one at the keyboard.",
     description:
       "v1.0 handles invoice requests end to end: a Gmail watcher picks up the email, Claude Code creates the invoice in Odoo through MCP, emails the PDF back and alerts the accounts team on WhatsApp. Social posting and a weekly CEO briefing are in development.",

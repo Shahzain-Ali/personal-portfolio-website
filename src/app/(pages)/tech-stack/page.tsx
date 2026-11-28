@@ -80,7 +80,7 @@ const layers: Layer[] = [
     title: "EVALUATION",
     tools: [
       { label: "RAGAS", usedIn: "AI Tutor" },
-      { label: "OpenAI Evals", usedIn: "AI Employee" },
+      { label: "OpenAI Evals" },
       { label: "DeepEval" },
     ],
   },
@@ -114,7 +114,7 @@ const layers: Layer[] = [
       { label: "WhatsApp", usedIn: "Receptionist" },
       { label: "Slack", usedIn: "Instagram" },
       { label: "Next.js", usedIn: "This site" },
-      { label: "Streamlit", usedIn: "AutoInvoice · AI Employee" },
+      { label: "Streamlit", usedIn: "AutoInvoice" },
       { label: "Chainlit" },
       { label: "Vercel AI SDK" },
     ],
